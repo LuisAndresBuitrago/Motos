@@ -1,0 +1,53 @@
+package co.edu.uniquindio.fx10.modelo;
+
+/**
+ * Clase que representa un producto
+ */
+public class Moto {
+    private String placa;
+    private String marca;
+    private String modelo;
+
+    public Moto() {
+    }
+
+    public Moto(String placa, String marca, String modelo) {
+        this.placa = placa;
+        this.marca = marca;
+        this.modelo = modelo;
+    }
+
+    public String getPlaca() {
+        return placa;
+    }
+
+    public void setPlaca(String placa) {
+        this.placa = placa;
+    }
+
+    public String getMarca() {
+        return marca;
+    }
+
+    public void setMarca(String marca) {
+        this.marca = marca;
+    }
+
+    public String getModelo() {
+        return modelo;
+    }
+
+    public void setModelo(String modelo) {
+        this.modelo = modelo;
+    }
+
+
+    @Override
+    public String toString() {
+        return "Producto{" +
+                "codigo='" + placa + '\'' +
+                ", nombre='" + marca + '\'' +
+                ", descripcion='" + modelo;
+    }
+}
+
